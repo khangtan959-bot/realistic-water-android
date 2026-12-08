@@ -11,6 +11,8 @@ This mod allows you to use sskaffy’s "Realistic Water" mod on your Android dev
 
 **Note:** Your device must support Vulkan 1.2 to run this mod. For the best experience, Vulkan 1.3 is recommended.
 
+## Please note that your phone needs Vulkan 1.2 or higher, and if you encounter any problems, try installing the appropriate Vulkan driver for your chip.
+
 ## Credits
 
 Original mod: https://github.com/sskaffy/Realistic-Water
